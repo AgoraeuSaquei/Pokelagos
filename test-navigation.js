@@ -8,7 +8,7 @@ const ctx={console,document:{getElementById:element,querySelector:element,queryS
   localStorage:{getItem:k=>store[k],setItem:(k,v)=>store[k]=v},scrollTo:noop,addEventListener:noop,
   setTimeout:noop,clearTimeout:noop,clearInterval:noop,matchMedia:()=>({matches:true})};
 ctx.window=ctx;
-const html=fs.readFileSync('Destinos_da_Costa_v23.html','utf8');
+const html=fs.readFileSync('Destinos_da_Costa_v231.html','utf8');
 for(const [,code] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)){
   if(code.includes('function decorate(')){ctx.DC_VISUALS={decorate:noop};continue}
   vm.runInNewContext(code,ctx);
@@ -16,7 +16,7 @@ for(const [,code] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)){
 const key='destinos-da-costa-v23',saved=()=>JSON.parse(store[key]);
 const input={name:'Costa 0',birth:'1992-03-12',cityId:'buzios',asOf:'2026-12-30'};
 const E=ctx.DC_ENGINE,events=E.simulate(input).events;
-const load=(e,pace)=>{store[key]=JSON.stringify({version:E.version,input,eventId:e.id,step:0,pace});nodes.load.onclick()};
+const load=(e,pace)=>{store[key]=JSON.stringify({edition:231,version:E.version,input,eventId:e.id,step:0,pace});nodes.load.onclick()};
 load(events[0]);
 assert.match(nodes.panel.innerHTML,/value="balanced" selected/);
 nodes.pace.onchange({target:{value:'fast'}});

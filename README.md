@@ -1,3 +1,12 @@
+# V2.3.1 — Ouro único · versão de teste
+
+Abra Destinos_da_Costa_v231.html e comece uma nova jornada para experimentar a rotação. A leitura de salvamentos anteriores conserva a escalação original e mostra no máximo uma borda dourada. Os campos de data continuam em DD/MM/AAAA.
+
+O primeiro parceiro elegível recebe ouro. Se outro conquistar a estrela de parceiro de uma vida, recebe também o ouro. O anterior mantém a pontuação de vínculo e passa para prata. Com a equipe cheia, o treinador pode dar uma chance a reservas de casa ou do laboratório quando há tipos repetidos. A preferência é por ampliar a variedade, sem retirar o ouro por esse mecanismo.
+
+Execute python build.py, node test-navigation.js e node test-gold.js. Para comparar as trajetórias, passe a test-gold.js o caminho do engine.js em uma cópia da V2.3 com os módulos correspondentes. As suítes de simulação, laços, narrativa, ritmo, dupla, parceiro de uma vida e navegação simulada passaram. A verificação de telas em navegador real continua pendente. O teste para Playwright está em test-browser-v231.py.
+
+---
 # V2.3 — Laços de uma Vida · versão de teste
 
 Abra Destinos_da_Costa_v23.html ou sirva index.html. O comando python build.py recria o HTML. As imagens externas dependem de conexão.

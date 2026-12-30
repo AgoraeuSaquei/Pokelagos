@@ -11,3 +11,9 @@ A diversidade da equipe e a preservação dos laços justificam mudanças nas es
 Bronze, prata e ouro multiplicam a seleção para cenas pessoais por 1,2 / 1,5 / 2. A proteção em trocas e saídas cresce por nível. Ouro impede troca e libertação. A primeira companhia de ouro com 12 anos de convivência, 12 datas marcantes, quatro dias de vínculo pessoal e participação em arco recebe a estrela. A revisão em dia de história ocorre no máximo uma vez a cada 365 dias, com 65% se há vaga e 45% se há substituição elegível. A evolução de uma reserva elegível permite revisão adicional de 75%. Com seis, exige tipo repetido, preserva a diversidade e protege ouro.
 
 Comparação de 60 perfis com 34 anos em 30/12/2026, nas dez cidades. V2.2 e V2.3 registraram respectivamente 46 e 54 favoritos ativos ao final, 173 e 171 trocas e 666 e 661 eventos de captura. Houve 26 reorganizações e 18 estrelas na V2.3. A seleção de encontros naturais permanece igual, mas as decisões posteriores podem alterar a trajetória e as capturas realizadas. O modo legado reproduziu os títulos, IDs, textos e participantes dos eventos dos 60 perfis.
+
+## V2.3.1
+
+O acúmulo de ouro impedia reorganizações. O ouro é único por pessoa e a prata pode descansar mesmo com vínculo alto. Com seis ativos, a revisão considera todas as reservas e dá dois pontos por tipo distinto adicional e um por repetição removida. Nenhuma substituição nessa revisão pode diminuir a cobertura. Em empate sem ganho, somente ouro ou favorito elegível pode entrar. Os sorteios de revisão continuam com os pesos e intervalos anteriores.
+
+Em 100 perfis de 26 anos, a V2.3 teve 96 times completos, 38 inteiramente dourados e 42 reorganizações. A V2.3.1 teve 91 completos, nenhum inteiramente dourado e 214 reorganizações. Entre os times completos, as repetições médias de tipo, incluindo tipos secundários, passaram de 2,25 para 0,74. As amostras de times completos diferem. As repetições continuam possíveis.
