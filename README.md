@@ -1,3 +1,22 @@
+# V2.3 — Laços de uma Vida · versão de teste
+
+Abra Destinos_da_Costa_v23.html ou sirva index.html. O comando python build.py recria o HTML. As imagens externas dependem de conexão.
+
+Comece uma nova jornada para testar a escalação e as trocas. Digite dia, mês e ano nos dois formulários, com oito números ou barras. O aplicativo exibe DD/MM/AAAA e mantém o valor ISO no motor. Para conferir as bordas na aba de companheiros, use Costa 0, 12/03/1992, Armação dos Búzios, personalidade automática e universo original. Perfil verificado até 30/12/2026.
+
+Bronze começa em 60 e prata em 75. Ouro exige 90 e momentos marcantes em três datas. A estrela identifica no máximo um parceiro por pessoa e aparece somente a partir da conquista. A biografia final traz uma homenagem. A preferência por famílias é interna.
+
+Os slots v23 são separados dos slots v201. Se não houver progresso novo, o carregamento consulta o slot anterior e mantém as regras antigas para essa história. As datas antigas preservam os valores já gravados. Novas trajetórias podem divergir da V2.2.
+
+## Testes
+
+- node test-lifetime.js verifica níveis, escalação, proteção, limite de seis e estrela única. Um argumento opcional com o caminho do engine.js da V2.2 ativa a comparação de 60 perfis e a reconstituição das histórias antigas.
+- python build.py e node test-navigation.js verificam o HTML em DOM simulado, incluindo retomada, 360 avanços, biografia, bordas, estrela e datas em ambos os modos.
+- node test-smoke.js, node test-connected.js, node test-narrative.js, node test-bonds.js e node test-pacing.js cobrem regressões.
+- python test-browser-v23.py requer Playwright e Chromium. A verificação visual em 390 e 1366 px continua pendente, pois o ambiente não contém o binário do navegador.
+
+---
+
 # V2.2 — Uma Vida em Episódios
 
 Abra Destinos_da_Costa_v22.html ou sirva index.html com os módulos da branch. Use python build.py para gerar o HTML único. Imagens externas ainda dependem de conexão.
