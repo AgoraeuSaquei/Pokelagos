@@ -85,3 +85,16 @@ footer span{white-space:normal!important;overflow-wrap:anywhere;min-width:0}#pai
 /* V2.1.1: navigation before team on mobile. */
 .type-chips{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:3px;max-width:100%;min-width:0}.type-chips .type-chip{font-size:9px;padding:3px 5px;white-space:nowrap}.battle-playback{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.battle-playback button{flex:1;min-height:44px}.journey-layout>.journey-controls,.journey-layout>.battle-playback{grid-column:1/-1;margin:0}.journey-layout>.journey-side{grid-column:2;grid-row:1}.journey-layout>.chapter-card{grid-column:1;grid-row:1}
 @media(max-width:900px){.journey-layout{grid-template-columns:minmax(0,1fr);gap:12px}.journey-layout>.chapter-card,.journey-layout>.journey-side,.journey-layout>.journey-controls,.journey-layout>.battle-playback{grid-column:1;grid-row:auto}.journey-layout>.journey-side{margin-top:4px}}
+
+/* V2.2 • leitura individual */
+.pace-picker{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:10px 0;font-size:.82rem;color:var(--ink);font-weight:650}
+.pace-picker select{width:auto;max-width:58%;min-height:44px;margin:0;padding:6px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.season-intro{display:grid;gap:4px;margin:15px 0;color:var(--green)}
+.season-intro small{color:var(--muted)}
+.season-intro strong{font-size:clamp(1.1rem,3vw,1.45rem);letter-spacing:-.02em}
+.coast-scene{max-width:68ch;border-left:3px solid var(--gold);padding:3px 14px;font:italic 1.06rem/1.6 Georgia,serif;color:var(--ink)}
+.episode-scenes{text-align:left;overflow-wrap:anywhere}
+.episode-scenes details{border-bottom:1px solid var(--line);padding:4px 0}
+.episode-scenes summary{cursor:pointer;padding:11px 0;color:var(--green);font-weight:650}
+.episode-scenes h3{font-size:1rem;margin:16px 0 4px}
+.episode-scenes small{display:block}

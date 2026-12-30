@@ -1,3 +1,20 @@
+# V2.2 — Uma Vida em Episódios
+
+Abra Destinos_da_Costa_v22.html ou sirva index.html com os módulos da branch. Use python build.py para gerar o HTML único. Imagens externas ainda dependem de conexão.
+
+Na jornada individual, escolha o ritmo acima do episódio. Completo exibe cada evento. Equilibrado (padrão) junta até três cenas cotidianas em 45 dias. Dinâmico reúne até quatro cenas em 365 dias, podendo fechar com arco, promessa, laço ou memória do mesmo dia. Todos os grupos respeitam cidade e idade. Abra as cenas pelo título para ler o texto original. Batalhas, evoluções e capturas continuam separadas. O total de episódios varia com o ritmo.
+
+Cada fase abre uma temporada e encerra a anterior. A primeira passagem por cada cidade traz uma vinheta de cotidiano. Memórias vinculadas informam data, idade, local e companheiros em comum quando identificados. O salvamento individual conserva evento e passo e acrescenta o ritmo. Ao retomar no meio de um grupo, só aparecem as cenas até o evento salvo. O modo dupla e a biografia final mantêm o formato anterior.
+
+## Verificação da branch
+
+- node test-pacing.js — 30 perfis nas dez cidades, 5.271 eventos em 5.271, 5.062 e 4.727 episódios respectivamente. Contagem de episódios, sem passos internos de batalha.
+- python build.py e node test-navigation.js — navegação no HTML em DOM simulado, com decoração visual desativada. Uma jornada de 155 episódios, 19 grupos, 360 avanços até a biografia. Inclui salvamento sem ritmo, mudança de modo, retorno e retomada.
+- node test-smoke.js, node test-connected.js e node test-narrative.js passaram. Dados e motor preservados.
+- Pendente validar telas e animações em navegador real. O executável local do Chromium estava ausente e o navegador remoto não acessou o servidor local. Para repetir com Python e Playwright, instale o Chromium do Playwright e execute python test-browser-v22.py após o build. O teste cobre larguras de 390 e 1366 px com movimento reduzido.
+
+---
+
 # V2.1 — Imersão e Narrativa
 
 Atualização editorial e visual. O motor e os dados são idênticos à V2.0.1; a versão do motor e as chaves de salvamento permanecem 2.0.1. O módulo `narrative.js` varia trechos conhecidos de modo determinístico, sem modificar eventos ou RNG. O diário, capítulos, biografias e principais textos de exportação usam a revisão; títulos históricos originais são mantidos nas referências. Local e estação são exibidos no capítulo; memórias vinculadas podem ser abertas e mudanças de equipe são mostradas após o acontecimento.
